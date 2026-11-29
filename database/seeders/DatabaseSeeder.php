@@ -243,5 +243,7 @@ Staff: curb notes and appointments."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
